@@ -1,8 +1,11 @@
 
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F9D5E5,50:E4C1F9,100:C1E1DC&height=220&section=header&text=Welcome%20to%20My%20Lab&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Scientific%20Machine%20Learning%20%26%20AI%20for%20Engineering&descAlignY=58&descSize=15"/>
+
+<img src=".research-cat.png" width="240" alt="Scientific Research Cat"/>
+
+<br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=B58ED2&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+a+Ph.D.+Student!;Exploring+AI+for+Engineering;Making+Science+a+Little+More+Magical!" />
 
@@ -14,7 +17,7 @@
 
 ## 🌸 About Me
 
-- 🔭 Ph.D. student of Beihang University
+- 🔭 Ph.D. student at Beihang University.
 - 🧬 Interested in scientific machine learning and computational science.
 - 🧊 Working on intelligent design of metamaterials.
 - 🌱 Learning something new every day!
@@ -37,7 +40,7 @@
 
 | 🌱 Project | ✨ Research Focus |
 |:---|:---|
-| 🌷 TPMS Inverse Design |
+| 🌷 TPMS Inverse Design | Intelligent designer|
 | 🪻 Skills | Useful skills |
 
 ## 🪄 My Research Toolbox
@@ -64,16 +67,6 @@
 ![Git](https://img.shields.io/badge/Git-FFC8DD?style=for-the-badge&logo=git&logoColor=B85C75)
 ![VS Code](https://img.shields.io/badge/VS%20Code-BDE0FE?style=for-the-badge&logo=visualstudiocode&logoColor=52769B)
 
-## 🍰 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=FFF5F8&title_color=A77BC1&text_color=84688E&icon_color=E8A2C2"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=F3EBFC&title_color=A77BC1&text_color=84688E"/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=FFF5F8&color=A77BC1&line=E8A2C2&point=B8A1D9&area=true&hide_border=true"/>
-
 </div>
 
 ## 💌 Let's Connect
@@ -88,7 +81,7 @@
 
 🌷 *Stay curious, keep learning, and enjoy the journey.* 🌷
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=E4C1F9&style=flat-square&label=Lovely+Visitors"/>
+<img src="https://komarev.com/ghpvc/?username=yanyanzi-1127&color=E4C1F9&style=flat-square&label=Lovely+Visitors"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C1E1DC,50:E4C1F9,100:F9D5E5&height=120&section=footer"/>
 
