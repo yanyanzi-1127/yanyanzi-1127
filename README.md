@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F9D5E5,50:E4C1F9,100:C1E1DC&height=220&section=header&text=Welcome%20to%20My%20Lab&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Scientific%20Machine%20Learning%20%26%20AI%20for%20Engineering&descAlignY=58&descSize=15"/>
 
-<img src=".research-cat.png" width="240" alt="Scientific Research Cat"/>
+<img src="./research-cat.png" width="240" alt="Scientific Research Cat"/>
 
 <br/>
 
