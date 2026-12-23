@@ -11,7 +11,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=B58ED2&center=true&vCenter=true&width=650&lines=Hello%2C+Exploring+AI+for+Engineering;Making+Science+a+Little+More+Magical!" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1000&color=B58ED2&center=true&vCenter=true&width=650&lines=Hello%2C+exploring+AI+for+Engineering;Making+Science+a+Little+More+Magical!" />
 
 ![PhD](https://img.shields.io/badge/Ph.D.-Student-E4C1F9?style=for-the-badge)
 ![Research](https://img.shields.io/badge/Scientific-Research-F9D5E5?style=for-the-badge)
